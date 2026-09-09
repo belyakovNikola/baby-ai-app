@@ -1,0 +1,44 @@
+name: baby_ai_app
+description: "AI-помощник для развития ребёнка 0-7 лет"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Состояние и DI (стандарт 2026)
+  flutter_riverpod: ^2.6.1
+
+  # Навигация (официальный роутер Flutter-команды)
+  go_router: ^14.6.2
+
+  # Сеть (мощнее http: интерсепторы, ретраи, таймауты) — для Шага 6B
+  dio: ^5.7.0
+
+  # Безопасное хранение JWT-токенов — для Шага 6B
+  flutter_secure_storage: ^9.2.4
+
+  # Настройки и флаги (onboarding пройден и т.п.)
+  shared_preferences: ^2.3.4
+
+  # ЛОКАЛЬНЫЕ уведомления: работают в РФ без Google-сервисов
+  flutter_local_notifications: ^17.2.4
+
+  # Даты и русская локаль
+  intl: any
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
